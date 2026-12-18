@@ -1,8 +1,9 @@
 # Jayson Stone — Stoneforge Labs
 
-Independent researcher, open-source technologist, honorably discharged U.S. Army
-Airborne Infantryman and combat veteran, and founder of
-[Stoneforge Labs](https://stoneforgelabs.org/).
+Independent researcher, open-source technologist, and founder of
+[Stoneforge Labs](https://stoneforgelabs.org/). An honorably discharged U.S.
+Army Airborne Infantryman and combat veteran focused on local AI, rigorous
+evaluation, and reproducible systems.
 
 ## Selected work
 
