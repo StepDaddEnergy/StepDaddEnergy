@@ -1,7 +1,7 @@
-# Jayson Stone
+# Jayson Stone — Stoneforge Labs
 
-Independent systems builder and founder of
-[Stoneforge Labs](https://github.com/Stoneforge-Labs).
+Independent researcher, open-source technologist, and founder of
+[Stoneforge Labs](https://stoneforgelabs.org/).
 
 ## Selected work
 
@@ -12,6 +12,8 @@ Independent systems builder and founder of
 
 ## Links
 
-[Website](https://stepdaddenergy.github.io/) ·
+[Stoneforge Labs](https://stoneforgelabs.org/) ·
+[Founder Profile](https://stoneforgelabs.org/founder.html) ·
+[jaysonstone.com](https://jaysonstone.com/) ·
 [Google Scholar](https://scholar.google.com/citations?user=SrzMV7sAAAAJ&hl=en) ·
 [Hugging Face](https://huggingface.co/StoneforgeLabs)
