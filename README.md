@@ -1,6 +1,6 @@
 # Jayson Stone — Stoneforge Labs
 
-Independent researcher, open-source technologist, and founder of
+Independent researcher, applied technologist, and founder of
 [Stoneforge Labs](https://stoneforgelabs.org/) — an independent, technically
 grounded research and experimentation laboratory that builds on proven
 knowledge, investigates unanswered questions, connects established technologies,
