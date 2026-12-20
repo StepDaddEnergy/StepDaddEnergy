@@ -10,6 +10,7 @@ An honorably discharged U.S. Army Airborne Infantryman and combat veteran.
 
 ## Selected work
 
+- [Can Sound Guide Spin? Testing a Hybrid Ultra-Low-Field NMR Design](https://www.thequietmargin.org/stories/can-sound-guide-spin-testing-a-hybrid-ultra-low-field-nmr-design/) - open architectural specification pairing 50 MSPS raw-RF ultrasound with a 2.00 µT quantum magnetometer.
 - [Gemma Gateway](https://github.com/Stoneforge-Labs/gemma-gateway) — upstream
   Gemini CLI running against local vLLM models.
 - [Gemma Rig](https://stoneforge-labs.github.io/gemma-rig/) — measured Gemma 4
